@@ -1,0 +1,20 @@
+node_modules
+.next
+.env*.local
+.env
+*.log
+.DS_Store
+*.tsbuildinfo
+
+# Reference materials (call recordings + transcripts) — never publish
+Call Recording.mp4
+Transcript.txt
+New Call/
+frames/
+*.mp4
+
+# Claude memory + Vercel link
+.remember/
+.vercel
+
+.vercel
